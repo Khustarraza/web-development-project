@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Marks Calculator</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:420px;margin:auto;padding:16px}
+label{display:block;margin-bottom:10px}
+input{display:block;width:100%;padding:8px;box-sizing:border-box}
+button{padding:10px 20px}
+#result{white-space:pre-line;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>Student Marks Calculator</h1>
+<label>Student name<input id="name"></label>
+<label>Mathematics (0–100)<input type="number" class="mark" min="0" max="100"></label>
+<label>Physics (0–100)<input type="number" class="mark" min="0" max="100"></label>
+<label>Programming (0–100)<input type="number" class="mark" min="0" max="100"></label>
+<label>English (0–100)<input type="number" class="mark" min="0" max="100"></label>
+<label>Web Development (0–100)<input type="number" class="mark" min="0" max="100"></label>
+<button id="btn" type="button">Calculate</button>
+<p id="result" aria-live="polite"></p>
+<script src="script.js"></script>
+</body>
+</html>

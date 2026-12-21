@@ -1,0 +1,9 @@
+body{font-family:system-ui,sans-serif;max-width:850px;margin:auto;padding:16px;line-height:1.6;color:#1c2540;background:#fff}
+nav a{margin-right:14px}
+img{max-width:100%;height:auto}
+h1{color:#1f4e8c}
+html{scroll-behavior:smooth}
+body.dark{background:#121a2e;color:#e8edf7}
+body.dark h1,body.dark a{color:#8fc1ff}
+section{padding:12px 0;border-bottom:1px solid #889}
+@media (max-width:520px){nav a{display:block}}
