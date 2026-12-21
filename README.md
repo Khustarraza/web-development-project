@@ -1,7 +1,7 @@
 # Web Development Laboratory
 
 **Name:** Khustar Raza  
-**Branch:** CSE core, 1st Semester  
+**Branch:** CSE- core, 1st Semester  
 **University:** Rungta International Skills University, Bhilai  
 **Course:** Web Development: HTML, CSS, and JavaScript (RU-100-01-00002-V2), Set C
 
